@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime data
+*.db
+data/*.db
+data/*.log
+.env
+.env.*
+.secrets/
+
+# Generated review/input artifacts
+data/gpt_generated/*
+!data/gpt_generated/
+!data/gpt_generated/README.md
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Build/output
+dist/
+build/
+outputs/
+output/
+tmp/

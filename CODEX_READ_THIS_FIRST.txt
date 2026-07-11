@@ -1,0 +1,35 @@
+Codex 작업 시작 전 반드시 읽을 안내
+
+이번 작업 목표는 하나입니다.
+STAGE1-MVA-CORE-LINKS-INTEGRITY-FIX
+
+공식 기준 소스는 이 ZIP 안의 FactoryGuardAI_Simulator입니다.
+이전 Codex 구현물은 참고용일 뿐 공식 base가 아닙니다.
+
+반드시 먼저 읽을 파일:
+1. AGENTS.md
+2. docs/CODEX_STAGE1_FIX_ORDER_AFTER_REVIEW.txt
+3. docs/CODEX_STAGE1_MVA_CORE_LINKS_FINAL_INSTRUCTION.txt
+4. docs/PROJECT_UNDERSTANDING_FOR_NON_MAJOR.txt
+5. docs/decision_notes/결정기록-0003-왜-DB-무결성과-RAG-인터페이스를-먼저-고정하는가.txt
+6. docs/decision_notes/결정기록-0004-왜-모듈형-모놀리스이고-왜-기술-전환을-나중에-하는가.txt
+7. docs/decision_notes/결정기록-0005-왜-Codex에는-전체-문서를-소스에-넣되-작업-필수문서는-제한하는가.txt
+
+이번 작업에서 하지 말 것:
+- React 전환 금지
+- LangChain 완전 연결 금지
+- ML 모델 학습 금지
+- 공개 데이터셋 연동 금지
+- 마이크로서비스 분리 금지
+- SonarQube/Dynatrace/Dependency-Cruiser 도입 금지
+- 기존 문서 삭제/축약/파일명 변경 금지
+- README 전체 재작성 금지
+
+이번 작업에서 할 것:
+- recommendation_id와 event_id 짝 검증
+- handover report의 event/action 짝 검증
+- worker_action 완료 시 anomaly_event.status를 action_taken으로 변경
+- SQLite Foreign Key와 PRAGMA foreign_keys=ON 유지
+- mismatch 테스트 추가
+- 기존 프로젝트 문서/결정기록 보존
+- 작업 완료 후 수정 파일 목록, diff, 테스트 결과 제출

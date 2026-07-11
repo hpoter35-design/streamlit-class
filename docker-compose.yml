@@ -1,0 +1,13 @@
+services:
+  factoryguard-ai:
+    build: .
+    container_name: factoryguard-ai
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./docs:/app/docs:ro
+      - ./vector_db:/app/vector_db
+    environment:
+      - FACTORYGUARD_ENV=local
+    restart: unless-stopped

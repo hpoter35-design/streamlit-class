@@ -1,0 +1,21 @@
+# Web API
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+
+# Data handling and anomaly detection
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+
+# DB extension path; current MVP uses sqlite3 stdlib, SQLAlchemy is included for Stage 2+
+SQLAlchemy>=2.0.0
+
+# RAG / LLM extension path
+langchain>=0.2.0
+langchain-community>=0.2.0
+chromadb>=0.5.0
+
+# Local testing
+httpx>=0.27.0
+pytest>=8.2.0
